@@ -14,8 +14,8 @@ internal class Program
 			.SelectMany(s => s.GetTypes())
 			.Where(p => type.IsAssignableFrom(p));
 
-		var year = 2025;
-		var day = 12;
+		var year = 2026;
+		var day = 1;
 		var part = 1;
 		var inputType = InputType.Real;
 		string? testExtra = null;
