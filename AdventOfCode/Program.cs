@@ -16,7 +16,7 @@ internal class Program
 
 		var year = 2026;
 		var day = 1;
-		var part = 1;
+		var part = 2;
 		var inputType = InputType.Real;
 		string? testExtra = null;
 
