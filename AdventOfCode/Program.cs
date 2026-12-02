@@ -7,7 +7,7 @@ internal class Program
 {
 	private static async Task Main(string[] args)
 	{
-		var manualInput = new List<string>(){"obbvb"};
+		var manualInput = new List<string>(){"vrvbvg"};
 
 		var type = typeof(IDay);
 		var dayTypes = AppDomain.CurrentDomain.GetAssemblies()
@@ -16,7 +16,7 @@ internal class Program
 
 		var year = 2026;
 		var day = 2;
-		var part = 1;
+		var part = 2;
 		var inputType = InputType.Real;
 		string? testExtra = "";
 

@@ -21,7 +21,25 @@ public class Year2026Day2 : IDay
 
 	public Task<string> RunSolution2Async(IList<string> input)
 	{
-		return Task.FromResult("");
+		var colorsGrouped = input.First().ToList().GroupBy(c => c)
+			.ToDictionary(g => g.Key, g => g.Count());
+		var colors = new List<char>();
+		foreach (var color in "rvbgyo")
+		{
+			if (!colorsGrouped.TryGetValue(color, out var value)) continue;
+			colors.AddRange(Enumerable.Repeat(color, value));
+		}
+
+		// Part 1 again
+		var currentColor = 'r';
+		var distance = 0;
+		foreach (var color in colors)
+		{
+			distance += GetDistance(currentColor, color);
+			currentColor = color;
+		}
+
+		return Task.FromResult(distance.ToString());
 	}
 	
 	public int GetDistance(char color1, char color2)
