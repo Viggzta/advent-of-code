@@ -7,7 +7,7 @@ internal class Program
 {
 	private static async Task Main(string[] args)
 	{
-		var manualInput = new List<string>();
+		var manualInput = new List<string>(){"obbvb"};
 
 		var type = typeof(IDay);
 		var dayTypes = AppDomain.CurrentDomain.GetAssemblies()
@@ -15,10 +15,10 @@ internal class Program
 			.Where(p => type.IsAssignableFrom(p));
 
 		var year = 2026;
-		var day = 1;
-		var part = 2;
+		var day = 2;
+		var part = 1;
 		var inputType = InputType.Real;
-		string? testExtra = null;
+		string? testExtra = "";
 
 		BoilerplateGenerator.CreateBoilerplateFile(year, day);
 
