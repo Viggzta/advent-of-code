@@ -15,8 +15,8 @@ internal class Program
 			.Where(p => type.IsAssignableFrom(p));
 
 		var year = 2026;
-		var day = 2;
-		var part = 2;
+		var day = 3;
+		var part = 1;
 		var inputType = InputType.Real;
 		string? testExtra = "";
 
